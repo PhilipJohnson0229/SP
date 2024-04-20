@@ -121,6 +121,7 @@ public class Player : MonoBehaviour
 
     private void Awake()
     {
+        //initialize states
         StateMachine = new PlayerStateMachine();
         IdleState = new PlayerIdleState(this, StateMachine, "Idle");
         MoveState = new PlayerMoveState(this, StateMachine, "Move");
